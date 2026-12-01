@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T22:52:23.598Z",
+  "actualizado": "2026-12-01T04:54:21.075Z",
   "tasas": {
     "trm": {
       "valor": 3498.46,
@@ -7,20 +7,20 @@
       "fuente": "datos.gov.co/32sa-8pi3"
     },
     "sofr": {
-      "valor": 3.95,
-      "fecha": "2026-11-25",
+      "valor": 3.98,
+      "fecha": "2026-11-27",
       "fuente": "newyorkfed.org"
     },
     "ibc": {
-      "valor": 18.89,
-      "fecha": "2026-11-01",
+      "valor": 19.51,
+      "fecha": "2026-12-01",
       "fuente": "datos.gov.co/pare-7x5i · SFC",
       "modalidad": "CONSUMO Y ORDINARIO",
-      "vigencia_hasta": "2026-11-30"
+      "vigencia_hasta": "2026-12-31"
     },
     "usura": {
-      "valor": 28.34,
-      "fecha": "2026-11-01",
+      "valor": 29.27,
+      "fecha": "2026-12-01",
       "fuente": "datos.gov.co/pare-7x5i · SFC",
       "nota": "IBC x 1,5 (regla legal)"
     },
@@ -50,10 +50,10 @@
     }
   },
   "estado": {
-    "trm": "ok",
+    "trm": "sin_actualizar",
     "sofr": "ok",
-    "ibc": "sin_actualizar",
-    "usura": "sin_actualizar",
+    "ibc": "ok",
+    "usura": "ok",
     "cdt90": "ok",
     "dtf": "ok",
     "banrep": "manual",
