@@ -1,14 +1,14 @@
 {
-  "actualizado": "2026-12-12T07:11:34.016Z",
+  "actualizado": "2026-12-15T11:37:49.781Z",
   "tasas": {
     "trm": {
-      "valor": 3507.07,
-      "fecha": "2026-12-12",
+      "valor": 3502.5,
+      "fecha": "2026-12-15",
       "fuente": "datos.gov.co/32sa-8pi3"
     },
     "sofr": {
-      "valor": 4.15,
-      "fecha": "2026-12-10",
+      "valor": 4.13,
+      "fecha": "2026-12-11",
       "fuente": "newyorkfed.org"
     },
     "ibc": {
@@ -52,8 +52,8 @@
   "estado": {
     "trm": "ok",
     "sofr": "ok",
-    "ibc": "sin_actualizar",
-    "usura": "sin_actualizar",
+    "ibc": "ok",
+    "usura": "ok",
     "cdt90": "ok",
     "dtf": "ok",
     "banrep": "manual",
