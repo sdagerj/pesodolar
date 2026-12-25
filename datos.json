@@ -1,9 +1,9 @@
 {
-  "actualizado": "2026-12-24T20:10:47.890Z",
+  "actualizado": "2026-12-25T20:02:38.414Z",
   "tasas": {
     "trm": {
-      "valor": 3450.9,
-      "fecha": "2026-12-24",
+      "valor": 3386.6,
+      "fecha": "2026-12-25",
       "fuente": "datos.gov.co/32sa-8pi3"
     },
     "sofr": {
@@ -25,16 +25,16 @@
       "nota": "IBC x 1,5 (regla legal)"
     },
     "cdt90": {
-      "valor": 11.0014,
-      "fecha": "2026-12-22",
+      "valor": 11.1519,
+      "fecha": "2026-12-23",
       "fuente": "datos.gov.co/axk9-g2nh · SFC",
-      "nota": "promedio ponderado por monto de 33 emisiones de CDT a 90 dias"
+      "nota": "promedio ponderado por monto de 38 emisiones de CDT a 90 dias"
     },
     "dtf": {
-      "valor": 11.0014,
-      "fecha": "2026-12-22",
+      "valor": 11.1519,
+      "fecha": "2026-12-23",
       "fuente": "datos.gov.co/axk9-g2nh · SFC",
-      "nota": "promedio ponderado por monto de 33 emisiones de CDT a 90 dias"
+      "nota": "promedio ponderado por monto de 38 emisiones de CDT a 90 dias"
     },
     "banrep": {
       "valor": 12.25,
